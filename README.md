@@ -11,9 +11,19 @@ A concise and intuitive to-do/task management Android app built with Kotlin. Hel
 - Dark mode support 
 
 ## Screenshots
-![homescreen](screenshots/homescreen.png)
-![darkmode](screenshots/darkmode.png)
-![starred](screenshots/starred.png)
+<table>
+  <tr>
+    <th>Homescreen</th>
+    <th>Darkmode</th>
+    <th>Starred</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/homescreen.png" width="250"></td>
+    <td><img src="screenshots/darkmode.png" width="250"></td>
+    <td><img src="screenshots/starred.png" width="250"></td>
+  </tr>
+</table>
+
 
 
 ## Installation & Setup
